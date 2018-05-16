@@ -40,6 +40,7 @@ receiveLocation方法是定位的回调。例如：
 
 结合demo.中的AddMapMarkActivity描述：
 完成聚合功能的步骤：
+
 1.定义的数据体ClusterBaiduItem ，点击mark的时候回调方法中会携带ClusterBaiduItem对象。例如：
 ![这里写图片描述](https://img-blog.csdn.net/20180516115928180?watermark/2/text/aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3FxXzI1OTg0MDE1/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70)
 

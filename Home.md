@@ -1,4 +1,4 @@
-##xymaplibrary库文档说明
+## xymaplibrary库文档说明
 
 1. 百度sdk版本
 2. 类说明
@@ -8,7 +8,7 @@
 ----------
 
 
-####**1.1 sdk版本**
+#### **1.1 sdk版本**
 * liblocSDK7b.so
 * libindoor.so
 * libBaiduMapSDK_map_v4_5_2.so
@@ -21,7 +21,7 @@
 ----------
 
 
-####**1.2 类介绍版本**
+#### **1.2 类介绍版本**
 ![这里写图片描述](https://img-blog.csdn.net/20180516110812685?watermark/2/text/aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3FxXzI1OTg0MDE1/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70)
 
 点位聚合库:请勿做更改
@@ -30,13 +30,13 @@
 ----------
 
 
-####**1.3类库的使用**
+#### **1.3类库的使用**
 使用定位，或者地图的时候，直接继承BaseMapActivity或者BaseLocationActivity。
-receiveLocation方法是定位成功的回调。例如：
+receiveLocation方法是定位的回调。例如：
 ![这里写图片描述](https://img-blog.csdn.net/20180516115351324?watermark/2/text/aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3FxXzI1OTg0MDE1/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70)
 
 
-####**1.3.1点位聚合介绍**
+#### **1.3.1点位聚合介绍**
 
 结合demo.中的AddMapMarkActivity描述：
 完成聚合功能的步骤：
